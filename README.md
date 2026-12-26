@@ -18,8 +18,8 @@
 <a href="https://devpost.com/mumar0223" target="_blank">
   <img src="https://img.shields.io/badge/DEVPOST-PROJECTS-F43F5E?style=for-the-badge&logo=devpost&logoColor=F8FAFC&labelColor=130D16" alt="Devpost" />
 </a>
-<a href="https://github.com/mumar0223?tab=followers" target="_blank">
-  <img src="https://img.shields.io/github/followers/mumar0223?style=for-the-badge&label=FOLLOWERS&color=FF2A5F&labelColor=130D16&logo=github&logoColor=F8FAFC" alt="GitHub Followers" />
+<a href="https://leetcode.com/u/MohdUmar0223/" target="_blank">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-api-faisalshohag.vercel.app%2FMohdUmar0223&query=%24.totalSolved&suffix=%20SOLVED&label=LEETCODE&color=FF2A5F&labelColor=130D16&style=for-the-badge&logo=leetcode&logoColor=F8FAFC" alt="LeetCode Live Solved Count" />
 </a>
 
 </div>
@@ -117,14 +117,26 @@
 
 <br />
 
-<p>
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=mumar0223&show_icons=true&bg_color=09060C&title_color=FF2A5F&text_color=F8FAFC&icon_color=FF2A5F&border_color=261829&border_radius=12" height="162" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mumar0223&layout=compact&bg_color=09060C&title_color=FF2A5F&text_color=F8FAFC&icon_color=FF2A5F&border_color=261829&border_radius=12" height="162" alt="Top Languages" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=mumar0223&background=09060C&border=261829&stroke=261829&ring=FF2A5F&fire=FF2A5F&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FF2A5F&sideLabels=CBD5E1&dates=94A3B8&border_radius=12" height="158" alt="GitHub Streak" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=mumar0223&show_icons=true&hide_rank=true&bg_color=09060C&title_color=FF2A5F&text_color=F8FAFC&icon_color=FF2A5F&border_color=261829&border_radius=12" width="100%" alt="GitHub Stats" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mumar0223&layout=compact&bg_color=09060C&title_color=FF2A5F&text_color=F8FAFC&icon_color=FF2A5F&border_color=261829&border_radius=12" width="100%" alt="Most Used Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://streak-stats.demolab.com?user=mumar0223&background=09060C&border=261829&stroke=261829&ring=FF2A5F&fire=FF2A5F&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FF2A5F&sideLabels=CBD5E1&dates=94A3B8&border_radius=12" width="100%" alt="GitHub Streak" />
+    </td>
+    <td align="center" width="50%">
+      <a href="https://leetcode.com/u/MohdUmar0223/" target="_blank">
+        <img src="https://leetcard.jacoblin.cool/MohdUmar0223?theme=dark&font=monospace&colors=09060C,261829,F8FAFC,94A3B8,FF2A5F,10B981,F59E0B,E11D48&border=1&radius=12" width="100%" alt="LeetCode Live Stats — MohdUmar0223" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -139,6 +151,7 @@
 <a href="https://github.com/mumar0223?tab=repositories" target="_blank">
   <img src="https://img.shields.io/badge/EXPLORE_REPOS-STAR_A_PROJECT-FF2A5F?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=130D16" alt="Explore Repositories" />
 </a>
+&nbsp;&nbsp;
 <a href="mailto:mumar0223@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-mumar0223%40gmail.com-F43F5E?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=130D16" alt="Email" />
 </a>
