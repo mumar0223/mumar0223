@@ -52,4 +52,57 @@
 
 ---
 
-<!-- Next sections will be added step-by-step: Featured Products, Tech Stack, Stats & Graphs -->
+<!-- ====================================================================== -->
+<!-- SECTION 3 — FEATURED PRODUCTS (YouTube Video Demos Only)               -->
+<!-- ====================================================================== -->
+
+<div align="center">
+
+<img src="./assets/heading-products.svg" alt="FEATURED PRODUCTS" width="100%" />
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/jA6qPK9lczs" target="_blank">
+        <img src="https://img.youtube.com/vi/jA6qPK9lczs/sddefault.jpg" alt="Graft AI Demo Video" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/sMjkabnQeFk" target="_blank">
+        <img src="https://img.youtube.com/vi/sMjkabnQeFk/maxresdefault.jpg" alt="JobNova Demo Video" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/U9UBsGaT9NU" target="_blank">
+        <img src="https://img.youtube.com/vi/U9UBsGaT9NU/maxresdefault.jpg" alt="ArchiText Demo Video" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=-akstnMACqg" target="_blank">
+        <img src="https://img.youtube.com/vi/-akstnMACqg/maxresdefault.jpg" alt="Slack Engineer AI Demo Video" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<!-- ====================================================================== -->
+<!-- SECTION 4 — TECH STACK (Planet Warp Selector + Overall Tech Tables)    -->
+<!-- ====================================================================== -->
+
+<div align="center">
+
+<img src="./assets/heading-stack.svg" alt="TECH STACK" width="100%" />
+
+<img src="./assets/tech-stack-warp.svg" alt="Tech Stack — Planet-to-Planet Warp Selector" width="100%" />
+
+</div>
+
+---
+
+<!-- Next sections will be added step-by-step: Stats & Contribution Graphs -->
