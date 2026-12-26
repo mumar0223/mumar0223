@@ -144,9 +144,9 @@
 
 <div align="center">
 
-<p>
-  <sub>Built with obsession &amp; autonomous agents &nbsp;·&nbsp; Found a project useful? Drop a ⭐ on a repo!</sub>
-</p>
+<img src="./assets/footer-vice.svg" alt="REMEMBER THE NAME!! UMAR FAROOQ — Found a project useful? Drop a star on a repo!" width="100%" />
+
+<br />
 
 <a href="https://github.com/mumar0223?tab=repositories" target="_blank">
   <img src="https://img.shields.io/badge/EXPLORE_REPOS-STAR_A_PROJECT-FF2A5F?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=130D16" alt="Explore Repositories" />
