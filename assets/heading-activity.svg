@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="108" viewBox="0 0 1200 108" role="img" aria-label="COMMIT WORLD">
+  <title>COMMIT WORLD</title>
+  <defs>
+    <radialGradient id="h-aura" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FF2A5F" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#881337" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#09060C" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="h-grad" x1="-20%" y1="0%" x2="120%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48">
+        <animate attributeName="stop-color" values="#E11D48;#FF2A5F;#F8FAFC;#FF2A5F;#E11D48" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="38%" stop-color="#FF2A5F">
+        <animate attributeName="stop-color" values="#FF2A5F;#F8FAFC;#FF2A5F;#E11D48;#FF2A5F" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="65%" stop-color="#F43F5E">
+        <animate attributeName="stop-color" values="#F43F5E;#FF2A5F;#F8FAFC;#F43F5E;#F43F5E" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#E11D48">
+        <animate attributeName="stop-color" values="#E11D48;#F43F5E;#FF2A5F;#E11D48;#E11D48" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="h-glow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="h-clip">
+      <rect x="12" y="10" width="1176" height="88" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect x="12" y="10" width="1176" height="88" rx="18" fill="none" stroke="#FF2A5F" stroke-width="1.6" opacity="0.42" filter="url(#h-glow)"/>
+  <g clip-path="url(#h-clip)">
+    <rect x="0" y="0" width="1200" height="108" fill="#09060C"/>
+    <rect x="0" y="0" width="1200" height="108" fill="url(#h-aura)"/>
+
+    <!-- Flanking HUD rails -->
+    <line x1="68.0" y1="54" x2="358.3" y2="54" stroke="#261829" stroke-width="1.4"/>
+    <line x1="68.0" y1="54" x2="358.3" y2="54" stroke="#FF2A5F" stroke-width="1.4" stroke-dasharray="48 260" opacity="0.85">
+      <animate attributeName="stroke-dashoffset" values="308;0" dur="3.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="841.7" y1="54" x2="1132.0" y2="54" stroke="#261829" stroke-width="1.4"/>
+    <line x1="841.7" y1="54" x2="1132.0" y2="54" stroke="#FF2A5F" stroke-width="1.4" stroke-dasharray="48 260" opacity="0.85">
+      <animate attributeName="stroke-dashoffset" values="0;308" dur="3.6s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Endpoint beacon dots -->
+    <rect x="64.0" y="51.5" width="5" height="5" fill="#FF2A5F">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="358.3" cy="54" r="2.4" fill="#F8FAFC" opacity="0.85"/>
+    <circle cx="841.7" cy="54" r="2.4" fill="#F8FAFC" opacity="0.85"/>
+    <rect x="1131.0" y="51.5" width="5" height="5" fill="#FF2A5F">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Micro labels -->
+    <text x="68" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2.2" fill="#94A3B8" opacity="0.7">SEC // 05</text>
+    <text x="1132" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2.2" fill="#FF2A5F" opacity="0.85">HAUNTED_RUN ●</text>
+
+    <!-- Dot-matrix heading -->
+    <g fill="url(#h-grad)" filter="url(#h-glow)">
+      <circle cx="396.16" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.06s" repeatCount="indefinite"/></circle>
+<circle cx="401.76" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.11s" repeatCount="indefinite"/></circle>
+<circle cx="407.36" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.17s" repeatCount="indefinite"/></circle>
+<circle cx="412.96" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.22s" repeatCount="indefinite"/></circle>
+<circle cx="390.56" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.03s" repeatCount="indefinite"/></circle>
+<circle cx="390.56" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.05s" repeatCount="indefinite"/></circle>
+<circle cx="390.56" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.08s" repeatCount="indefinite"/></circle>
+<circle cx="390.56" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.10s" repeatCount="indefinite"/></circle>
+<circle cx="390.56" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.12s" repeatCount="indefinite"/></circle>
+<circle cx="396.16" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.21s" repeatCount="indefinite"/></circle>
+<circle cx="401.76" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.26s" repeatCount="indefinite"/></circle>
+<circle cx="407.36" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.32s" repeatCount="indefinite"/></circle>
+<circle cx="412.96" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.37s" repeatCount="indefinite"/></circle>
+<circle cx="434.24" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.43s" repeatCount="indefinite"/></circle>
+<circle cx="439.84" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.48s" repeatCount="indefinite"/></circle>
+<circle cx="445.44" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.54s" repeatCount="indefinite"/></circle>
+<circle cx="428.64" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.40s" repeatCount="indefinite"/></circle>
+<circle cx="451.04" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.62s" repeatCount="indefinite"/></circle>
+<circle cx="428.64" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.42s" repeatCount="indefinite"/></circle>
+<circle cx="451.04" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.64s" repeatCount="indefinite"/></circle>
+<circle cx="428.64" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.45s" repeatCount="indefinite"/></circle>
+<circle cx="451.04" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.67s" repeatCount="indefinite"/></circle>
+<circle cx="428.64" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.47s" repeatCount="indefinite"/></circle>
+<circle cx="451.04" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.69s" repeatCount="indefinite"/></circle>
+<circle cx="428.64" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.50s" repeatCount="indefinite"/></circle>
+<circle cx="451.04" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.72s" repeatCount="indefinite"/></circle>
+<circle cx="434.24" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.58s" repeatCount="indefinite"/></circle>
+<circle cx="439.84" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.63s" repeatCount="indefinite"/></circle>
+<circle cx="445.44" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.69s" repeatCount="indefinite"/></circle>
+<circle cx="466.72" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.75s" repeatCount="indefinite"/></circle>
+<circle cx="489.12" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.97s" repeatCount="indefinite"/></circle>
+<circle cx="466.72" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.77s" repeatCount="indefinite"/></circle>
+<circle cx="472.32" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.83s" repeatCount="indefinite"/></circle>
+<circle cx="483.52" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.94s" repeatCount="indefinite"/></circle>
+<circle cx="489.12" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.99s" repeatCount="indefinite"/></circle>
+<circle cx="466.72" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.80s" repeatCount="indefinite"/></circle>
+<circle cx="477.92" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.91s" repeatCount="indefinite"/></circle>
+<circle cx="489.12" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.02s" repeatCount="indefinite"/></circle>
+<circle cx="466.72" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.82s" repeatCount="indefinite"/></circle>
+<circle cx="477.92" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.93s" repeatCount="indefinite"/></circle>
+<circle cx="489.12" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.04s" repeatCount="indefinite"/></circle>
+<circle cx="466.72" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.85s" repeatCount="indefinite"/></circle>
+<circle cx="489.12" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.07s" repeatCount="indefinite"/></circle>
+<circle cx="466.72" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.87s" repeatCount="indefinite"/></circle>
+<circle cx="489.12" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.09s" repeatCount="indefinite"/></circle>
+<circle cx="466.72" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="0.90s" repeatCount="indefinite"/></circle>
+<circle cx="489.12" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.12s" repeatCount="indefinite"/></circle>
+<circle cx="504.80" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.12s" repeatCount="indefinite"/></circle>
+<circle cx="527.20" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.34s" repeatCount="indefinite"/></circle>
+<circle cx="504.80" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.15s" repeatCount="indefinite"/></circle>
+<circle cx="510.40" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.20s" repeatCount="indefinite"/></circle>
+<circle cx="521.60" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.31s" repeatCount="indefinite"/></circle>
+<circle cx="527.20" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.37s" repeatCount="indefinite"/></circle>
+<circle cx="504.80" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.17s" repeatCount="indefinite"/></circle>
+<circle cx="516.00" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.28s" repeatCount="indefinite"/></circle>
+<circle cx="527.20" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.39s" repeatCount="indefinite"/></circle>
+<circle cx="504.80" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.20s" repeatCount="indefinite"/></circle>
+<circle cx="516.00" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.31s" repeatCount="indefinite"/></circle>
+<circle cx="527.20" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.42s" repeatCount="indefinite"/></circle>
+<circle cx="504.80" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.22s" repeatCount="indefinite"/></circle>
+<circle cx="527.20" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.44s" repeatCount="indefinite"/></circle>
+<circle cx="504.80" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.25s" repeatCount="indefinite"/></circle>
+<circle cx="527.20" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.47s" repeatCount="indefinite"/></circle>
+<circle cx="504.80" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.27s" repeatCount="indefinite"/></circle>
+<circle cx="527.20" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.49s" repeatCount="indefinite"/></circle>
+<circle cx="542.88" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.50s" repeatCount="indefinite"/></circle>
+<circle cx="548.48" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.55s" repeatCount="indefinite"/></circle>
+<circle cx="554.08" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.61s" repeatCount="indefinite"/></circle>
+<circle cx="548.48" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.58s" repeatCount="indefinite"/></circle>
+<circle cx="548.48" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.60s" repeatCount="indefinite"/></circle>
+<circle cx="548.48" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.63s" repeatCount="indefinite"/></circle>
+<circle cx="548.48" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.65s" repeatCount="indefinite"/></circle>
+<circle cx="548.48" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.68s" repeatCount="indefinite"/></circle>
+<circle cx="542.88" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.65s" repeatCount="indefinite"/></circle>
+<circle cx="548.48" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.70s" repeatCount="indefinite"/></circle>
+<circle cx="554.08" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.76s" repeatCount="indefinite"/></circle>
+<circle cx="569.76" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.76s" repeatCount="indefinite"/></circle>
+<circle cx="575.36" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.81s" repeatCount="indefinite"/></circle>
+<circle cx="580.96" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.87s" repeatCount="indefinite"/></circle>
+<circle cx="586.56" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.93s" repeatCount="indefinite"/></circle>
+<circle cx="592.16" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.98s" repeatCount="indefinite"/></circle>
+<circle cx="580.96" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.90s" repeatCount="indefinite"/></circle>
+<circle cx="580.96" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.92s" repeatCount="indefinite"/></circle>
+<circle cx="580.96" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.95s" repeatCount="indefinite"/></circle>
+<circle cx="580.96" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="1.97s" repeatCount="indefinite"/></circle>
+<circle cx="580.96" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.00s" repeatCount="indefinite"/></circle>
+<circle cx="580.96" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.02s" repeatCount="indefinite"/></circle>
+<circle cx="634.72" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.40s" repeatCount="indefinite"/></circle>
+<circle cx="657.12" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.62s" repeatCount="indefinite"/></circle>
+<circle cx="634.72" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.42s" repeatCount="indefinite"/></circle>
+<circle cx="657.12" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.64s" repeatCount="indefinite"/></circle>
+<circle cx="634.72" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.45s" repeatCount="indefinite"/></circle>
+<circle cx="657.12" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.67s" repeatCount="indefinite"/></circle>
+<circle cx="634.72" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.47s" repeatCount="indefinite"/></circle>
+<circle cx="645.92" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.58s" repeatCount="indefinite"/></circle>
+<circle cx="657.12" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.69s" repeatCount="indefinite"/></circle>
+<circle cx="634.72" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.50s" repeatCount="indefinite"/></circle>
+<circle cx="645.92" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.61s" repeatCount="indefinite"/></circle>
+<circle cx="657.12" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.72s" repeatCount="indefinite"/></circle>
+<circle cx="634.72" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.52s" repeatCount="indefinite"/></circle>
+<circle cx="640.32" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.58s" repeatCount="indefinite"/></circle>
+<circle cx="651.52" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.69s" repeatCount="indefinite"/></circle>
+<circle cx="657.12" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.74s" repeatCount="indefinite"/></circle>
+<circle cx="634.72" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.55s" repeatCount="indefinite"/></circle>
+<circle cx="657.12" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.77s" repeatCount="indefinite"/></circle>
+<circle cx="678.40" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.83s" repeatCount="indefinite"/></circle>
+<circle cx="684.00" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.88s" repeatCount="indefinite"/></circle>
+<circle cx="689.60" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.94s" repeatCount="indefinite"/></circle>
+<circle cx="672.80" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.80s" repeatCount="indefinite"/></circle>
+<circle cx="695.20" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.02s" repeatCount="indefinite"/></circle>
+<circle cx="672.80" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.82s" repeatCount="indefinite"/></circle>
+<circle cx="695.20" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.04s" repeatCount="indefinite"/></circle>
+<circle cx="672.80" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.85s" repeatCount="indefinite"/></circle>
+<circle cx="695.20" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.07s" repeatCount="indefinite"/></circle>
+<circle cx="672.80" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.87s" repeatCount="indefinite"/></circle>
+<circle cx="695.20" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.09s" repeatCount="indefinite"/></circle>
+<circle cx="672.80" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.90s" repeatCount="indefinite"/></circle>
+<circle cx="695.20" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.12s" repeatCount="indefinite"/></circle>
+<circle cx="678.40" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="2.98s" repeatCount="indefinite"/></circle>
+<circle cx="684.00" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.03s" repeatCount="indefinite"/></circle>
+<circle cx="689.60" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.09s" repeatCount="indefinite"/></circle>
+<circle cx="710.88" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.15s" repeatCount="indefinite"/></circle>
+<circle cx="716.48" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.20s" repeatCount="indefinite"/></circle>
+<circle cx="722.08" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.26s" repeatCount="indefinite"/></circle>
+<circle cx="727.68" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.31s" repeatCount="indefinite"/></circle>
+<circle cx="710.88" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.17s" repeatCount="indefinite"/></circle>
+<circle cx="733.28" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.39s" repeatCount="indefinite"/></circle>
+<circle cx="710.88" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.20s" repeatCount="indefinite"/></circle>
+<circle cx="733.28" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.42s" repeatCount="indefinite"/></circle>
+<circle cx="710.88" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.22s" repeatCount="indefinite"/></circle>
+<circle cx="716.48" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.28s" repeatCount="indefinite"/></circle>
+<circle cx="722.08" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.33s" repeatCount="indefinite"/></circle>
+<circle cx="727.68" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.39s" repeatCount="indefinite"/></circle>
+<circle cx="710.88" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.25s" repeatCount="indefinite"/></circle>
+<circle cx="722.08" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.36s" repeatCount="indefinite"/></circle>
+<circle cx="710.88" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.27s" repeatCount="indefinite"/></circle>
+<circle cx="727.68" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.44s" repeatCount="indefinite"/></circle>
+<circle cx="710.88" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.30s" repeatCount="indefinite"/></circle>
+<circle cx="733.28" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.52s" repeatCount="indefinite"/></circle>
+<circle cx="748.96" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.52s" repeatCount="indefinite"/></circle>
+<circle cx="748.96" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.54s" repeatCount="indefinite"/></circle>
+<circle cx="748.96" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.57s" repeatCount="indefinite"/></circle>
+<circle cx="748.96" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.59s" repeatCount="indefinite"/></circle>
+<circle cx="748.96" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.62s" repeatCount="indefinite"/></circle>
+<circle cx="748.96" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.64s" repeatCount="indefinite"/></circle>
+<circle cx="748.96" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.67s" repeatCount="indefinite"/></circle>
+<circle cx="754.56" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.72s" repeatCount="indefinite"/></circle>
+<circle cx="760.16" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.78s" repeatCount="indefinite"/></circle>
+<circle cx="765.76" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.83s" repeatCount="indefinite"/></circle>
+<circle cx="771.36" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.89s" repeatCount="indefinite"/></circle>
+<circle cx="787.04" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.89s" repeatCount="indefinite"/></circle>
+<circle cx="792.64" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.95s" repeatCount="indefinite"/></circle>
+<circle cx="798.24" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.00s" repeatCount="indefinite"/></circle>
+<circle cx="803.84" cy="37.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.06s" repeatCount="indefinite"/></circle>
+<circle cx="787.04" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.92s" repeatCount="indefinite"/></circle>
+<circle cx="809.44" cy="42.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.14s" repeatCount="indefinite"/></circle>
+<circle cx="787.04" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.94s" repeatCount="indefinite"/></circle>
+<circle cx="809.44" cy="48.40" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.16s" repeatCount="indefinite"/></circle>
+<circle cx="787.04" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.97s" repeatCount="indefinite"/></circle>
+<circle cx="809.44" cy="54.00" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.19s" repeatCount="indefinite"/></circle>
+<circle cx="787.04" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="3.99s" repeatCount="indefinite"/></circle>
+<circle cx="809.44" cy="59.60" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.21s" repeatCount="indefinite"/></circle>
+<circle cx="787.04" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.02s" repeatCount="indefinite"/></circle>
+<circle cx="809.44" cy="65.20" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.24s" repeatCount="indefinite"/></circle>
+<circle cx="787.04" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.04s" repeatCount="indefinite"/></circle>
+<circle cx="792.64" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.10s" repeatCount="indefinite"/></circle>
+<circle cx="798.24" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.15s" repeatCount="indefinite"/></circle>
+<circle cx="803.84" cy="70.80" r="2.30"><animate attributeName="r" values="2.30;2.58;2.30;2.30" keyTimes="0;0.14;0.30;1" dur="3.8s" begin="4.21s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Subtle vertical scan shimmer -->
+    <rect x="0" y="0" width="1200" height="2" fill="#FF2A5F" opacity="0.16">
+      <animate attributeName="y" values="8;100" dur="4.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="12" y="10" width="1176" height="88" rx="18" fill="none" stroke="#261829" stroke-width="1.5"/>
+  <rect x="12" y="10" width="1176" height="88" rx="18" fill="none" stroke="#FF2A5F" stroke-width="1" opacity="0.5"/>
+</svg>

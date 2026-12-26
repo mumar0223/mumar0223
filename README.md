@@ -105,4 +105,46 @@
 
 ---
 
-<!-- Next sections will be added step-by-step: Stats & Contribution Graphs -->
+<!-- ====================================================================== -->
+<!-- SECTION 5 — COMMIT WORLD (GRAFT Haunted Runner + Live Stats)           -->
+<!-- ====================================================================== -->
+
+<div align="center">
+
+<img src="./assets/heading-activity.svg" alt="COMMIT WORLD" width="100%" />
+
+<img src="https://raw.githubusercontent.com/mumar0223/mumar0223/output/haunted-runner.svg" alt="Haunted Commit World — GRAFT Ghost Runner across 52 weeks of live GitHub commits" width="100%" />
+
+<br />
+
+<p>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=mumar0223&show_icons=true&bg_color=09060C&title_color=FF2A5F&text_color=F8FAFC&icon_color=FF2A5F&border_color=261829&border_radius=12" height="162" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mumar0223&layout=compact&bg_color=09060C&title_color=FF2A5F&text_color=F8FAFC&icon_color=FF2A5F&border_color=261829&border_radius=12" height="162" alt="Top Languages" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=mumar0223&background=09060C&border=261829&stroke=261829&ring=FF2A5F&fire=FF2A5F&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FF2A5F&sideLabels=CBD5E1&dates=94A3B8&border_radius=12" height="158" alt="GitHub Streak" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<p>
+  <sub>Built with obsession &amp; autonomous agents &nbsp;·&nbsp; Found a project useful? Drop a ⭐ on a repo!</sub>
+</p>
+
+<a href="https://github.com/mumar0223?tab=repositories" target="_blank">
+  <img src="https://img.shields.io/badge/EXPLORE_REPOS-STAR_A_PROJECT-FF2A5F?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=130D16" alt="Explore Repositories" />
+</a>
+<a href="mailto:mumar0223@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-mumar0223%40gmail.com-F43F5E?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=130D16" alt="Email" />
+</a>
+
+<br />
+
+<sub>Engineered by <a href="https://github.com/mumar0223"><b>@mumar0223</b></a></sub>
+
+</div>
