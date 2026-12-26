@@ -26,4 +26,30 @@
 
 ---
 
-<!-- Next sections will be added step-by-step: About Me, Featured Products, Tech Stack, Stats & Graphs -->
+<!-- ====================================================================== -->
+<!-- SECTION 2 — ABOUT ME (Animated Solar System Theme)                     -->
+<!-- ====================================================================== -->
+
+<div align="center">
+
+<img src="./assets/heading-about.svg" alt="ABOUT ME" width="100%" />
+
+<p>
+  <em>Full Stack Engineer &nbsp;|&nbsp; AI/ML Developer &nbsp;|&nbsp; Agentic AI &amp; Intelligent Systems &nbsp;|&nbsp; Server Infrastructure</em>
+</p>
+
+<img src="./assets/about-solar-terminal.svg" alt="About Mohammad Umar Farooq — Animated Solar System Terminal" width="100%" />
+
+<br />
+
+<img src="./assets/about-pillars.svg" alt="What I Build — Agentic AI, Full-Stack Systems, Infra & AST Ops" width="100%" />
+
+<br />
+
+<img src="./assets/about-highlights.svg" alt="Latest Projects — JobNova, Graft AI, Buds Mapper, VyaparSetu" width="100%" />
+
+</div>
+
+---
+
+<!-- Next sections will be added step-by-step: Featured Products, Tech Stack, Stats & Graphs -->
